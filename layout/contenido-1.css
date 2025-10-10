@@ -1,0 +1,60 @@
+main {
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+}
+
+.contenido-html article {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+li {
+    list-style-type: none;
+}
+
+#logo-HTML {
+    color: red;
+}
+
+#logo-CSS {
+    color: blue
+}
+
+#logo-JS {
+    color: #ffdd00;
+}
+
+h1 {
+    color:#ffdd00
+}
+
+h2{
+    padding-top: 2rem;
+}
+
+strong {
+    color: #09f;
+}
+
+.codigo-css pre {
+    margin: 0;
+    padding: 5px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.codigo-css {
+    display: flex;
+    margin-left: 50px;
+    padding-left: 0px;
+    background-color: antiquewhite;
+    color:  initial;
+    width: 550px;
+    border-radius: 15px;
+}
+.codigo-css em{
+    color:red;
+}

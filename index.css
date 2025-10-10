@@ -1,0 +1,42 @@
+    body {
+        background-color: #3e3e3e;
+        font-family: system-ui;
+    }
+    
+    
+    button {
+        padding: 2px 15px;
+        border: none;
+        border-radius: 6px;
+        background-color: #007bff;
+        color: white;
+        cursor: pointer;
+        margin-right: 5px;
+    }
+
+    button:hover {
+        background-color: #0056b3;
+    }
+
+    /* Estilos para botón deshabilitado */
+    button:disabled {
+        background-color: #6c757d;  /* Color gris */
+        color: #ffffff;
+        cursor: not-allowed;        /* Cursor de "no permitido" */
+        opacity: 0.6;              /* Opcional: hace el botón más transparente */
+    }
+
+    /* Evitar el hover cuando está deshabilitado */
+    button:disabled:hover {
+        background-color: #6c757d;  /* Mantiene el mismo color gris */
+    }
+
+    footer {
+        color: #000;
+        margin-top: auto;         /* Empuja el footer al fondo */
+        background-color: #f0f0f0;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        border-top: 1px solid #ccc;
+    }

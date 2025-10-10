@@ -1,0 +1,148 @@
+
+
+h1 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    border: 1px solid #0a0a0a;
+}
+
+td {
+    padding: 10px 12px;
+    border: 1px solid #0a0a0a;
+    vertical-align: top;
+}
+
+/* tr:nth-child(even) {
+    background-color: #f9f9f9;
+} */
+
+tr:hover,
+.layout:nth-child(even):hover,
+.ux:nth-child(even):hover,
+.lenguaje:nth-child(even):hover,
+.bunding:nth-child(even):hover,
+.frameworks:nth-child(even):hover ,
+.metaFrameworks:nth-child(even):hover, 
+.unitTests:nth-child(even):hover,
+.apiRest:nth-child(even):hover,
+.cloud:nth-child(even):hover,
+.movilidad:nth-child(even):hover
+{
+    background-color: #f5f5f5;
+}
+
+.sesion-num {
+    text-align: center;
+    font-weight: bold;
+    color: #666;
+}
+
+.modulo {
+    font-weight: bold;
+    color: #2196F3;
+}
+
+.layout {
+    background-color: #f3e0bb;
+}
+
+.ux {
+    background-color: #eaf7cb;
+}
+
+.lenguaje {
+    background-color: #cbdef7;
+}
+
+.bunding {
+    background-color: #f7cbef;
+}
+
+.frameworks {
+    background-color: #f7cbe6;
+}
+
+.unitTests {
+    background-color: #cbf3f7;
+}
+
+.metaFrameworks {
+    background-color: #cbf7e0;
+}
+
+.apiRest {
+    background-color: #f7f0cb;
+}
+
+.cloud {
+    background-color: #e4f7cb;
+}
+
+.movilidad {
+    background-color: #e6cbf7;
+}
+
+.layout:nth-child(even) {
+    background-color: #f4d79c;
+} 
+
+.ux:nth-child(even) {
+    background-color: #def79d;
+} 
+
+.lenguaje:nth-child(even) {
+    background-color: #95bff7;
+}
+
+.bunding:nth-child(even) {
+    background-color: #f6abe8;
+}
+
+.frameworks:nth-child(even) {
+    background-color: #f7aad9;
+}
+ 
+.metaFrameworks:nth-child(even) {
+    background-color: #9df5c7;
+}
+
+.unitTests:nth-child(even) {
+    background-color: #a0ecf3;
+}
+
+.apiRest:nth-child(even)  {
+    background-color: #f4e38f;
+}
+
+.cloud:nth-child(even) {
+    background-color: #d4f8a6;
+}
+
+.movilidad:nth-child(even) {
+    background-color: #d7a6f8;
+}
+
+.contenido {
+    text-align: center;
+}
+
+.fecha {
+    white-space: nowrap;
+}

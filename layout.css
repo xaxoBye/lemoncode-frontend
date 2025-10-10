@@ -1,0 +1,30 @@
+    /* Reset mínimo */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html, body {
+        height: 100%;
+    }
+
+    body {
+        color:aliceblue;
+        display: flex;
+        flex-direction: column;   /* Coloca contenido + footer en columna */
+        justify-content: center;  /* Centra verticalmente el contenido */
+        align-items: center;      /* Centra horizontalmente */
+        min-height: 100vh;
+    }
+
+    footer {
+        color: #000
+        margin-top: auto;         /* Empuja el footer al fondo */
+        background-color: #f0f0f0;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        border-top: 1px solid #ccc;
+    }
+

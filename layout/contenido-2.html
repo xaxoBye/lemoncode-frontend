@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+    <title>LAYOUT - sesión 2</title>
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="../layout.css">
+    <script>
+        function handleCalendario() {
+            window.location.href = "../calendario.html";
+        }
+        // Obtener parámetros de la URL
+        const params = new URLSearchParams(window.location.search);
+        const sesion = params.get("sesion");
+        const modulo = params.get("modulo");
+        const fecha  = params.get("fecha");
+
+        // Usarlos en la página
+        document.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("infoPiePagina").innerHTML =
+                `<strong>${modulo}</strong> <small>Sesión ${sesion}  - ${fecha}</small>`;
+        });
+    </script>
+</head>
+<body>
+    Aquí iran los links de las páginas relacionadas con la lección de este día y la documentación.
+</body>
+<footer>
+    <button onClick="handleCalendario()">Calendario</button>
+    <p id="infoPiePagina">Info</p>
+</footer>
+</html>
