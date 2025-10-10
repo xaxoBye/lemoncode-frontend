@@ -1,5 +1,9 @@
 ## Nota.
 
+### Se ha comentado el fech para poder trabajar con archivos locales.
+
+### No se necesita el hhp-server, por ahora.
+
 Necesita un servidor local porque hace un fecth de archivos en la máquina local.
 
 Utilizar en la terminal: http-server
